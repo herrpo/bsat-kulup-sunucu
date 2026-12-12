@@ -1,0 +1,2 @@
+drwxrwxr-x 2 herrpo kulup 4096 Dec 12 10:00 /srv/kulup
+kulup:x:1001:herrpo
