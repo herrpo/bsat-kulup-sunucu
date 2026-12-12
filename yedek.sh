@@ -1,7 +1,7 @@
 #!/bin/bash
 # yedek.sh /srv/kulup dizinini tarih damgasıyla yedekler
 
-HEDEF_DIZIN="$HOME/yedekler"
+HEDEF_DIZIN="$HOME/yedek"
 TARIH=$(date +%F)
 ARSIV="$HEDEF_DIZIN/kulup-$TARIH.tar.gz"
 

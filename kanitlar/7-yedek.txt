@@ -1,5 +1,5 @@
 total 4.0K
--rw-rw-r-- 1 herrpo herrpo 525 Dec 12 13:09 kulup-2026-12-12.tar.gz
+-rw-rw-r-- 1 herrpo herrpo 1.6K Dec 12 13:41 kulup-2026-12-12.tar.gz
 ---
 srv/kulup/
 srv/kulup/index.html
