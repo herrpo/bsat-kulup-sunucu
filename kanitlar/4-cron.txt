@@ -1,4 +1,4 @@
 
  
 */5 * * * * /home/herrpo/kulup-sunucu/duyuru.sh
--rwxrwxr-x 1 herrpo herrpo 545 Dec 12 12:13 duyuru.sh
+-rwxrwxr-x 1 herrpo herrpo 3479 Dec 12 13:50 duyuru.sh
