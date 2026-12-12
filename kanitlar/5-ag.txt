@@ -1,0 +1,12 @@
+tcp   LISTEN 0      511          0.0.0.0:8556      0.0.0.0:*   
+tcp   LISTEN 0      511             [::]:8556         [::]:*   
+HTTP/1.1 200 OK
+Server: nginx
+Date: Sat, 12 Dec 2026 18:01:41 GMT
+Content-Type: text/html
+Content-Length: 540
+Last-Modified: Sat, 12 Dec 2026 18:00:01 GMT
+Connection: keep-alive
+ETag: "6b1d8ba1-21c"
+Accept-Ranges: bytes
+
