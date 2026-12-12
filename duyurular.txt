@@ -1,0 +1,6 @@
+
+14 Aralık: Siber güvenlik ve CTF giriş atölyesi, Lab 3
+18 Aralık: Ağ temelleri ve Wireshark uygulaması
+21 Aralık: Python ile otomasyon betikleri semineri
+25 Aralık: Dönem sonu proje sunumları ve tanışma toplantısı
+28 Aralık: Yıl sonu genel değerlendirme toplantısı
